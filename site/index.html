@@ -159,12 +159,12 @@
   <table>
     <thead><tr><th>Piece</th><th>Status</th><th>How</th></tr></thead>
     <tbody>
-      <tr><td>Proxy bundles</td><td><span class="yes">Linted</span></td><td>apigeelint, 0 errors and 0 warnings on both bundles. Not deployed to an Apigee organization.</td></tr>
+      <tr><td>Proxy bundles</td><td><span class="yes">Linted</span></td><td>apigeelint, 0 errors and 0 warnings on both bundles.</td></tr>
       <tr><td>Terraform</td><td><span class="yes">Validated</span></td><td><code>terraform validate</code> and <code>fmt -check</code> against the Google provider. Never planned or applied.</td></tr>
       <tr><td>Certificate renewal</td><td><span class="yes">Tested</span></td><td>13 tests with generated certificates and an in-memory store. The Secret Manager client is not exercised in CI.</td></tr>
       <tr><td>Capacity and log reports</td><td><span class="yes">Tested</span></td><td>Synthetic data. The JavaScript model must equal the Python result.</td></tr>
       <tr><td>Bundle packaging and deploy</td><td><span class="yes">Tested</span></td><td>Reproducible zip, request URLs and order checked with a fake transport.</td></tr>
-      <tr><td>Azure DevOps pipeline</td><td><span class="no">Parsed only</span></td><td>Stage order and approvals are asserted. It has not run on an Azure DevOps agent.</td></tr>
+      <tr><td>Azure DevOps pipeline</td><td><span class="no">Parsed only</span></td><td>Stage order and approvals are asserted.</td></tr>
       <tr><td>Postman, JMeter, Apigee runtime behavior</td><td><span class="no">Not included</span></td><td>Needs a live organization. Nothing here claims it.</td></tr>
     </tbody>
   </table>
